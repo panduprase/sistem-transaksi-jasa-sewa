@@ -1,0 +1,53 @@
+:root{--accent:#db2777;--bg:#f4f6fa;--ink:#1f2937;--mute:#6b7280;--line:#e5e7eb}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:236px;background:#111827;color:#e5e7eb;padding:18px 12px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow:auto;flex-shrink:0}
+.brand{font-weight:700;font-size:18px;padding:6px 10px 14px;color:#fff}
+.sidebar nav a{display:block;padding:9px 12px;border-radius:8px;color:#cbd5e1;text-decoration:none;margin-bottom:2px}
+.sidebar nav a:hover{background:#1f2937}
+.sidebar nav a.on{background:var(--accent);color:#fff}
+.grp{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#64748b;padding:14px 12px 6px}
+.user{margin-top:auto;padding:12px;font-size:13px;color:#94a3b8;display:flex;justify-content:space-between;gap:8px}
+.user a{color:#fca5a5;text-decoration:none}
+.main{flex:1;padding:26px 30px;min-width:0}
+h1{margin:0 0 18px;font-size:24px}
+h3{margin:18px 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;border-top:4px solid var(--accent)}
+.stat span{color:var(--mute);font-size:13px}
+.stat b{display:block;font-size:22px;margin-top:6px}
+.tblwrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:18px}
+.tbl{width:100%;border-collapse:collapse;background:#fff}
+.tbl th,.tbl td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.tbl th{background:#f9fafb;font-size:13px;color:var(--mute);white-space:nowrap}
+.tbl th.r,.tbl td.r{text-align:right}
+.tbl tfoot td{font-weight:700;background:#f9fafb}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.danger{background:#dc2626}
+.btn.sm{padding:5px 10px;font-size:13px}
+.form label{display:block;margin:12px 0 4px;font-weight:600;font-size:14px}
+.form input,.form select,.form textarea,input.in,select.in{width:100%;padding:9px 10px;border:1px solid #d1d5db;border-radius:8px;font:inherit;background:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 16px}
+.actions{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.alert{padding:10px 14px;border-radius:8px;margin-bottom:14px}
+.alert.ok{background:#dcfce7;color:#166534}
+.alert.err{background:#fee2e2;color:#991b1b}
+.badge{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600}
+.b-ok{background:#dcfce7;color:#166534}.b-warn{background:#fef3c7;color:#92400e}.b-bad{background:#fee2e2;color:#991b1b}.b-info{background:#dbeafe;color:#1e40af}
+.toolbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.toolbar form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sum{display:flex;gap:28px;justify-content:flex-end;flex-wrap:wrap;margin:14px 0}
+.sum div{text-align:right}.sum b{display:block;font-size:20px}
+.nota{max-width:720px;background:#fff;border:1px solid var(--line);padding:26px;margin:0 auto 18px}
+.nota h2{margin:0}
+.nota .head{text-align:center;border-bottom:2px solid #111;padding-bottom:10px;margin-bottom:14px}
+.nota .meta{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;margin-bottom:12px}
+.muted{color:var(--mute)}
+.login{display:grid;place-items:center;min-height:100vh}
+.login .card{width:340px}
+.mono{font-variant-numeric:tabular-nums}
+@media(max-width:800px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static}.main{padding:16px}}
+@media print{.sidebar,.btn,.toolbar,.noprint{display:none!important}.main{padding:0}.nota{border:0}body{background:#fff}}
